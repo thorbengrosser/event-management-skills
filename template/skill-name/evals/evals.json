@@ -1,0 +1,17 @@
+{
+  "skill_name": "skill-name",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A realistic request an event planner would type that SHOULD trigger this skill",
+      "expected_output": "What a good result looks like",
+      "should_trigger": true
+    },
+    {
+      "id": 2,
+      "prompt": "A nearby request that should NOT trigger this skill",
+      "expected_output": "Skill is not used",
+      "should_trigger": false
+    }
+  ]
+}
