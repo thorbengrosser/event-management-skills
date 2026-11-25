@@ -14,6 +14,14 @@ metadata:
 - Situations and requests this skill is for.
 - Situations it is NOT for (and what to do instead).
 
+## House rules
+
+- **Confirm the event first.** If an `event-fact-sheet.md` exists in the conversation or project, read it and confirm the event name and dates with the user. If not, ask for them. Never mix facts from different events.
+- **Never invent facts.** Venue details, times, menus, names and prices come from the user or the fact sheet. Mark anything missing as `[TO CONFIRM]`.
+- **List manual steps up front.** Before starting, tell the user which steps they must do themselves (uploads, settings, approvals).
+- **Verify what you write.** After saving anything to a tool or file, read it back and report what actually saved.
+- **Always leave a fallback.** If a write fails, give a ready-to-paste version so the job still gets done by hand.
+
 ## Inputs to gather
 
 Ask for, or look for, these before starting:
