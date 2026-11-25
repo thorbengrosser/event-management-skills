@@ -24,7 +24,19 @@ Every skill here passed three tests:
 | 11 | `feedback-presenter` | After | Feedback data → presentable summary. |
 | 12 | `event-intro-animation` | Any | Branded opener and title animations. |
 | 13 | `event-video-edit` | After | Cutting and assembling event footage. |
-| 14–24 | _open_ | | New ideas; on-site skills welcome. |
+| 14–24 | _open_ | | Pick from the candidates below or new ideas. |
+
+## Candidates for days 14–24
+
+On-site ideas, not yet scheduled:
+
+| Skill | What it does |
+|---|---|
+| `seating-plan` | Guest list + constraints (VIPs, couples, keep-apart, dietary) → table plan and place cards; re-solves on day-of drop-outs. Solver script. |
+| `mc-cue-cards` | Run of show + speaker bios → moderator cards with intros, transitions, timing cues; rebuilt in seconds after a speaker swap. |
+| `door-flow-calculator` | Attendees, desks, seconds per check-in → queue time, staff needed, when to open doors. Small script. |
+| `photographer-shot-list` | Run of show + must-have people → timed shot list for photo/video crew. Pairs with the video skills. |
+| `crew-morning-brief` | Last night's notes + today's run of show → two-minute crew stand-up: changes, risks, who does what. Also covers shift handover notes. |
 
 ## Design rules
 
