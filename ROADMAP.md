@@ -1,42 +1,42 @@
 # Roadmap: the advent calendar
 
-One new skill per day, 1–24 December 2026. After Christmas we consolidate: merge overlaps, tidy bundles in `marketplace.json`, cut a v1.0 release.
+Twelve skills, one every other day, 1–23 December 2026. Twelve good skills beat twenty-four half-finished ones: the day in between goes into design, evals and testing. After Christmas we consolidate: merge overlaps, tidy bundles in `marketplace.json`, cut a v1.0 release.
 
-Every skill here passed three tests:
+Every skill here passed four tests:
 1. **Platform-independent:** works from files, photos, exports or notes; produces docs, messages or files. No specific event platform required.
 2. **Recurring:** came up repeatedly in real event work.
 3. **Real judgement:** Claude adds thinking, not just API calls.
+4. **Beats a plain prompt:** the skill carries structure, rules or code that an LLM would not get right unprompted. Plain copywriting does not count.
 
 ## Schedule
 
-| Day | Skill | Phase | What it does |
-|---|---|---|---|
-| 1 | `event-fact-sheet` | Before | Confirms which event, then holds the facts: venue, times, menus, contacts, visual identity. Other skills read it if present. |
-| 2 | `run-of-show` | Before | Minute-by-minute run of show / Ablaufplan. |
-| 3 | `site-visit-capture` | Before | "I'm at the venue": what to clarify now, discrepancies with earlier emails, confirmation email. |
-| 4 | `event-comms-drafter` | Before | Know-before-you-go, vendor confirmations, thank-yous, drafted from the fact sheet. |
-| 5 | `staff-shift-plan` | Before | Names, shifts, doors → master table and printable cards; quick reprints after changes. |
-| 6 | `event-kit-checklist` | Before | Packing list: devices, batteries, weights, connectivity, fees. |
-| 7 | `event-print-collateral` | Before | Menu cards, signage, maps, thermal labels (with printer rules built in). |
-| 8 | `attendee-list-reconcile` | On site | Diff two attendee lists (export vs door list vs client sheet), dedupe, fix, flag. |
-| 9 | `paper-survey-digitizer` | After | Scanned feedback forms → spreadsheet by session. |
-| 10 | `post-event-debrief` | After | Running notes and transcripts → debrief doc and follow-up list. |
-| 11 | `feedback-presenter` | After | Feedback data → presentable summary. |
-| 12 | `event-intro-animation` | Any | Branded opener and title animations. |
-| 13 | `event-video-edit` | After | Cutting and assembling event footage. |
-| 14–24 | _open_ | | Pick from the candidates below or new ideas. |
+| Day | Skill | Phase | What it does | Status |
+|---|---|---|---|---|
+| 1 | `event-fact-sheet` | Before | Confirms which event, then holds the facts: venue, times, menus, contacts, visual identity. A plain Markdown file with a stable structure, so other skills and other LLMs can read it. | Ready |
+| 3 | `run-of-show` | Before | Minute-by-minute run of show / Ablaufplan. | Needs design: the output format decides whether this is worth having. |
+| 5 | `site-visit-capture` | Before | "I'm at the venue": what to clarify now, discrepancies with earlier emails, confirmation email. | Needs design: define inputs (photos, voice notes, plans) and outputs. |
+| 7 | `staff-shift-plan` | Before | Names, roles, shifts, positions → master table and printable cards; quick reprints after changes. | Needs design: all crew roles, not just check-in staff. |
+| 9 | `event-print-collateral` | Before | Signage, Wi-Fi password sheets, menu cards, maps, thermal labels (with printer rules built in). | Needs design: settle the full list of printables. |
+| 11 | `seating-plan` | Before | Guest list + constraints (VIPs, couples, keep-apart, dietary) → table plan and place cards; re-solves on day-of drop-outs. Solver script. | Needs design |
+| 13 | `photographer-shot-list` | Before | Run of show + must-have people → timed shot list for photo/video crew. | Needs design |
+| 15 | `crew-morning-brief` | On site | Last night's notes + today's run of show → two-minute crew stand-up: changes, risks, who does what. Also covers shift handover notes. | Ready |
+| 17 | `paper-survey-digitizer` | After | Scanned feedback forms → spreadsheet by session. | Ready |
+| 19 | `post-event-debrief` | After | Running notes and transcripts → debrief doc and follow-up list. | Ready |
+| 21 | `event-intro-animation` | Any | Branded opener and title animations. | Ready |
+| 23 | `event-video-edit` | After | Cutting and assembling event footage. | Ready |
 
-## Candidates for days 14–24
+## Considered and dropped
 
-On-site ideas, not yet scheduled:
+So we don't propose them again:
 
-| Skill | What it does |
+| Skill | Why not |
 |---|---|
-| `seating-plan` | Guest list + constraints (VIPs, couples, keep-apart, dietary) → table plan and place cards; re-solves on day-of drop-outs. Solver script. |
-| `mc-cue-cards` | Run of show + speaker bios → moderator cards with intros, transitions, timing cues; rebuilt in seconds after a speaker swap. |
-| `door-flow-calculator` | Attendees, desks, seconds per check-in → queue time, staff needed, when to open doors. Small script. |
-| `photographer-shot-list` | Run of show + must-have people → timed shot list for photo/video crew. Pairs with the video skills. |
-| `crew-morning-brief` | Last night's notes + today's run of show → two-minute crew stand-up: changes, risks, who does what. Also covers shift handover notes. |
+| `event-comms-drafter` | Copywriting. LLMs already do this well without a skill. |
+| `attendee-list-reconcile` | A plain prompt does the job. |
+| `event-kit-checklist` | No clear point beyond a generic list. |
+| `feedback-presenter` | Dull; mostly covered by `paper-survey-digitizer` and `post-event-debrief`. |
+| `mc-cue-cards` | Too thin. |
+| `door-flow-calculator` | Too much for now. Could come back later. |
 
 ## Design rules
 
