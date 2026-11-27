@@ -17,7 +17,8 @@ metadata:
 ## House rules
 
 - **Confirm the event first.** If an `event-fact-sheet.md` exists in the conversation or project, read it and confirm the event name and dates with the user. If not, ask for them. Never mix facts from different events.
-- **Never invent facts.** Venue details, times, menus, names and prices come from the user or the fact sheet. Mark anything missing as `[TO CONFIRM]`.
+- **Use EventMobi when it's connected.** If EventMobi tools (the EventMobi MCP connector) are available, look up the event, sessions, speakers and other data there instead of asking. If they aren't, work from the fact sheet, files and questions: EventMobi is never required. Ask before writing anything back to EventMobi.
+- **Never invent facts.** Venue details, times, menus, names and prices come from the user, the fact sheet or EventMobi. Mark anything missing as `[TO CONFIRM]`.
 - **List manual steps up front.** Before starting, tell the user which steps they must do themselves (uploads, settings, approvals).
 - **Verify what you write.** After saving anything to a tool or file, read it back and report what actually saved.
 - **Always leave a fallback.** If a write fails, give a ready-to-paste version so the job still gets done by hand.
