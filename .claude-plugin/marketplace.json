@@ -8,5 +8,13 @@
     "description": "Agent Skills for event planners: planning, onsite operations and post-event work.",
     "version": "0.1.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "event-planning",
+      "description": "Before the event: fact sheet and planning documents.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/event-fact-sheet"]
+    }
+  ]
 }

@@ -1,0 +1,59 @@
+{
+  "skill_name": "event-fact-sheet",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We just got the brief for the Nordwind Product Summit 2027. Website is https://summit.example.com. Can you make me a fact sheet?",
+      "expected_output": "Invites more sources (design guidelines, emails, notes) in one short message, reads the website, drafts event-fact-sheet.md in the fixed format with [TO CONFIRM] gaps, asks at most five prioritised questions, then delivers the .md plus a one-page HTML in the event's colours, and a change log entry 'Created from: website'.",
+      "should_trigger": true
+    },
+    {
+      "id": 2,
+      "prompt": "Hier sind die Website https://partnertag.example.de, unser CI-Manual als PDF und die letzten Mails mit der Location. Fass mir bitte die Eckdaten zusammen, damit das ganze Team auf dem gleichen Stand ist.",
+      "expected_output": "Builds the fact sheet and one-pager in German (headings translated, order kept), takes colours and fonts from the CI manual, venue facts from the newest emails, no prices or private phone numbers, at most five questions.",
+      "should_trigger": true
+    },
+    {
+      "id": 3,
+      "prompt": "The venue just emailed: doors now open at 8:00 instead of 8:30 and the Wi-Fi password is Harbour2027. Please update the fact sheet.",
+      "expected_output": "Reads the existing event-fact-sheet.md, confirms the event, updates doors and Wi-Fi, adds one change-log entry (08:30 -> 08:00, Wi-Fi password added, source: venue email with date), rebuilds the HTML page, refreshes project memory, lists the changes and invites the next update.",
+      "should_trigger": true
+    },
+    {
+      "id": 4,
+      "prompt": "Here are the notes from today's kick-off call with the client and the event website. Put together an event overview we can share with the crew.",
+      "expected_output": "Takes only agreed decisions from the call notes (with the meeting date as source), turns open ideas into Open points, builds the fact sheet and one-pager, at most five questions.",
+      "should_trigger": true
+    },
+    {
+      "id": 5,
+      "prompt": "Can you pull the facts for our user conference from EventMobi and make a one-pager for the team?",
+      "expected_output": "Uses the EventMobi connector if available (narrow searches, asks which event if several match), fills dates, venue, headline sessions and speakers from it, asks only about what EventMobi and other sources don't cover, writes nothing back to EventMobi. Without the connector, asks for the website instead.",
+      "should_trigger": true
+    },
+    {
+      "id": 9,
+      "prompt": "Attached: our 40-page event working document for the Lisbon partner forum and the company brand guidelines PDF. The event page is already offline. Can you turn this into a fact sheet for the crew?",
+      "expected_output": "Takes most facts from the working document, keeps Key times to a daily skeleton, leaves out log-ins, spending limits and private numbers, keeps work mobiles of the on-site lead and key suppliers, flags contradictions and date typos as [TO CONFIRM: A or B?]. Takes colours (ranked, values cross-checked), fonts with the named free alternative, logo rules and tone of voice from the guidelines, but no contacts from them. Looks up the venue address on the venue's website before asking. The page passes the contrast check and uses only logo files it actually has.",
+      "should_trigger": true
+    },
+    {
+      "id": 6,
+      "prompt": "Write the minute-by-minute run of show for day 1 of the summit.",
+      "expected_output": "Skill is not used (run of show).",
+      "should_trigger": false
+    },
+    {
+      "id": 7,
+      "prompt": "Draft a thank-you email to all speakers of last week's conference.",
+      "expected_output": "Skill is not used (copywriting).",
+      "should_trigger": false
+    },
+    {
+      "id": 8,
+      "prompt": "What's the budget split between catering and AV for the gala?",
+      "expected_output": "Skill is not used; budgets never go in the fact sheet.",
+      "should_trigger": false
+    }
+  ]
+}

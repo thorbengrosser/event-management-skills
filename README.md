@@ -7,7 +7,7 @@ Every skill is self-contained and can be used on its own in Claude (claude.ai, C
 
 | Skill | What it does |
 |---|---|
-| _coming soon_ | |
+| [`event-fact-sheet`](skills/event-fact-sheet/SKILL.md) | Turns the event website, design guidelines, emails and notes (or EventMobi) into one fact sheet: `event-fact-sheet.md` plus a one-page website in the event's look. Asks at most five questions, keeps a change log. Other skills read it. |
 
 ## Installing
 
@@ -17,8 +17,9 @@ Download the skill's `.zip` from the [latest release](../../releases/latest), th
 **Claude Code**
 ```
 /plugin marketplace add thorbengrosser/event-management-skills
-/plugin install <bundle>@event-management-skills
+/plugin install event-planning@event-management-skills
 ```
+Bundles: `event-planning` (before the event).
 
 **Any Agent Skills-compatible tool**
 Copy the folder `skills/<skill-name>/` into that tool's skills directory.
