@@ -10,6 +10,13 @@ Thanks for helping event planners work better with AI.
 4. Add the skill to a bundle in `.claude-plugin/marketplace.json` and to the table in `README.md`.
 5. `python scripts/validate.py` must pass.
 
+## Releasing (maintainer)
+
+1. Add a `## <version> · <title>` section at the top of `CHANGELOG.md`'s entries (e.g. `## 0.2.0 · Day 3: …`).
+2. Bump `metadata.version` in `.claude-plugin/marketplace.json`.
+3. Commit to `main`, then `git tag v<version>` and `git push origin v<version>`.
+4. The release workflow validates, builds one `.zip` per skill and publishes them with the changelog section as release notes.
+
 ## Rules
 
 - **Self-contained:** a skill may only reference files inside its own folder. If two skills need the same material, copy it.
